@@ -31,5 +31,7 @@ function quizPays(country, choices, answer){
     let country = Math.floor(Math.random(), pays)
     let choices = Math.floor(Math.random(), capitale)
     let answer = countries.capitale
+
+    
 }
 
