@@ -16,6 +16,12 @@ Lors de chaque tour on doit trouver la capitale du pays en question parmi 4 choi
 A l'issue des 20 questiobn le quiz s'arrete : "Fin du quiz, vous avez eu xx/20"
 Aussi un bouton recommencer doit apparaitre et recharger le jeu lorsque l'on clique -->
 
+<h2>Question ? :</h2>
+
+<p>Réponse 1</p>
+<p>Réponse 2</p>
+<p>Réponse 3</p>
+<p>Réponse 4</p>
 
 
 <?php

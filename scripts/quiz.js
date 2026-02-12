@@ -20,3 +20,6 @@
 // -> Afficher pour chaque tour / question le score 
 
 // A la toute fin le score final et un bouton "recommencer"
+
+import countries from "../pays-capitales.json" with {type:'json'};
+

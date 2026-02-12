@@ -7,7 +7,7 @@ include "dotenv.php";
 
 class DB {
     // Le data source name, une string qui contient certaines infos de connexion 
-    private static $dsn = "mysql:dbname=app-sqy271;host=localhost";
+    private static $dsn = "mysql:dbname=php-app-sqy27.1;host=localhost";
     // On va préciser les options pour PDO, ici récupérer comme réponse de la BDD sous forme de tableau associatif
     private static $options = array(PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC);
 

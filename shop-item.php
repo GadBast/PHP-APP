@@ -78,7 +78,7 @@ if (isset($_POST["submit"])) {
         $content = htmlspecialchars($_POST["comment"]);
 
         // Ajout du commentaire en BDD, d'abord notre requete
-        $sql = "INSERT INTO comments(content, id_user, id_product) VALUES(?, ?, ?)";
+        $sql = "INSERT INTO comments(com, id_user, id_product) VALUES(?, ?, ?)";
 
         // On fait notre logique habituelle de requete préparée
         $stmt = $db->prepare($sql);
@@ -92,7 +92,7 @@ if (isset($_POST["submit"])) {
 }
 
 // AFFICHAGE DES DIFFERENTS COMMENTAIRES 
-$sqlComment = "SELECT comments.id, content, id_user, id_product, comments.timestamp_comment, username, avatar FROM comments INNER JOIN users ON comments.id_user = users.id WHERE id_product = ?";
+$sqlComment = "SELECT comments.id, com, id_user, id_product, comments.datecom, username, avatar FROM comments INNER JOIN users ON comments.id_user = users.id WHERE id_product = ?";
 $stmt = $db->prepare($sqlComment);
 $stmt->execute([$product["id"]]);
 $comments = $stmt->fetchAll();
@@ -211,10 +211,10 @@ if (isset($_GET["delete"])) {
                         <p class="relative text-xl whitespace-nowrap truncate overflow-hidden"><?= $comment["username"] ?></p>
                         <a class="text-gray-500 text-xl" href="#"><i class="fa-solid fa-trash"></i></a>
                     </div>
-                    <p class="text-gray-400 text-sm"><?= $comment["timestamp_comment"] ?></p>
+                    <p class="text-gray-400 text-sm"><?= $comment["datecom"] ?></p>
                 </div>
             </div>
-            <p class="-mt-4 text-gray-500"><?= $comment["content"] ?></p>
+            <p class="-mt-4 text-gray-500"><?= $comment["com"] ?></p>
         </div>
 
         <?php endforeach ?>
