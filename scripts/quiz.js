@@ -21,5 +21,15 @@
 
 // A la toute fin le score final et un bouton "recommencer"
 
-import countries from "../pays-capitales.json" with {type:'json'};
+import countries from '../pays-capitales.json' with { type: 'json' };
+
+// Je recup mon tableau avec tous les pays dans la variable countries 
+console.log(countries)
+
+
+function quizPays(country, choices, answer){
+    let country = Math.floor(Math.random(), pays)
+    let choices = Math.floor(Math.random(), capitale)
+    let answer = countries.capitale
+}
 

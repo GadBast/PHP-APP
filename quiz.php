@@ -5,6 +5,8 @@ include "partials/check-session.php";
 
 ?>
 
+<script type="module" src="scripts/quiztest.js" defer></script>
+
 <h1>Page de quiz</h1>
 
 <!-- En alliant JS et HTML / PHP on veut coder un quiz dynamique qui 
@@ -22,7 +24,6 @@ Aussi un bouton recommencer doit apparaitre et recharger le jeu lorsque l'on cli
 <p>Réponse 2</p>
 <p>Réponse 3</p>
 <p>Réponse 4</p>
-
 
 <?php
 
